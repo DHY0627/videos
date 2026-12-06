@@ -2,8 +2,14 @@
 
 一个程序员频道里每一期视频的源码。**视频本身不放这里**，放 [Releases](https://github.com/DHY0627/videos/releases)。
 
-这里放的是「能重建出那期视频的全部代码」：纯原生 HTML + CSS + JavaScript，
-没有框架、没有构建工具、没有 npm 依赖。双击 `index.html` 就能看。
+这里放的是「能重建出那期视频的全部代码」。
+
+Ep01 是纯原生 HTML + CSS + JavaScript，没有框架、没有构建工具、没有 npm 依赖，
+双击 `index.html` 就能看。
+
+从 Ep02 开始换了路线：画面不再手写 HTML，改用 [DrawAI](https://github.com/DHY0627/drawai-canvas)
+画布上的镜头卡生成 React 场景（Remotion 风格），再逐帧渲染。源码在各期对应的项目仓库里，
+这里只留成片和每期的说明。
 
 ---
 
@@ -12,6 +18,10 @@
 | 期号 | 标题 | 时长 | 源码 | 成片 |
 | --- | --- | --- | --- | --- |
 | Ep01 | 账号自我介绍 | 2:00 | [Ep01_杂食鲸鱼](Ep01_杂食鲸鱼/) | [下载](https://github.com/DHY0627/videos/releases/download/ep01/Ep01_1080p60.mp4) |
+| Ep02 | 8 个字符，写出一个能编译自己的编译器 | 2:27 | [brainfuck-compiler](https://github.com/DHY0627/brainfuck-compiler) | [下载](https://github.com/DHY0627/videos/releases/download/ep02/Ep02_brainfuck_1080p30.mp4) |
+| Ep03 | 让 AI 写乐谱 | 1:51 | [dsh-musicai](https://github.com/DHY0627/dsh-musicai) | [下载](https://github.com/DHY0627/videos/releases/download/ep03/Ep03_musicai_1080p30.mp4) |
+
+每一期的封面、简介、评论区资料卡都附在对应 Release 的 Assets 里。
 
 ---
 
